@@ -1,0 +1,39 @@
+CA-02|Paraíso: Paraíso (Costa Rica) (0) no Localidades; cabecera sugerida: Paraíso
+CA-02|Santiago: Santiago de Paraíso (19) solo poblados (no Barrios)
+CA-02|Orosi: Orosi (Costa Rica) (0) no Localidades; cabecera sugerida: Orosi
+CA-02|Cachí: Cachí (0) Localidades vacía; cabecera sugerida: Cachí
+CA-02|Llanos de Santa Lucía: Llanos de Santa Lucía (3) solo poblados (no Barrios)
+CA-02|Birrisito: Birrisito (2) barrios
+CA-03|Tres Ríos: Tres Ríos (La Unión) (4) barrios
+CA-03|San Diego: San Diego (La Unión) (7) barrios
+CA-03|San Juan: San Juan de La Unión (Costa Rica) (13) barrios
+CA-03|San Rafael: San Rafael de La Unión (0) no Localidades; cabecera sugerida: San Rafael
+CA-03|Concepción: Concepción de La Unión (10) barrios
+CA-03|Dulce Nombre: Dulce Nombre de La Unión (2) barrios
+CA-03|San Ramón: San Ramón de La Unión (0) fetch failed; page not found
+CA-03|Río Azul: Río Azul (Costa Rica) (2) barrios
+CA-04|Juan Viñas: Juan Viñas (Costa Rica) (9) barrios
+CA-04|Tucurrique: Tucurrique (10) solo poblados (no Barrios)
+CA-04|Pejibaye: Pejibaye de Jiménez (0) no Localidades; cabecera sugerida: Pejibaye
+CA-04|La Victoria: La Victoria (Cartago) (0) page not found
+CA-05|Turrialba: Turrialba (0) no Localidades; cabecera sugerida: Turrialba
+CA-05|La Suiza: La Suiza (Turrialba) (0) page not found
+CA-05|Peralta: Peralta de Turrialba (1) solo poblados (no Barrios)
+CA-05|Santa Cruz: Santa Cruz (Turrialba) (18) solo poblados (no Barrios)
+CA-05|Santa Teresita: Santa Teresita de Turrialba (0) no Localidades; cabecera sugerida: Santa Teresita
+CA-05|Pavones: Pavones de Turrialba (10) solo poblados (no Barrios)
+CA-05|Tuis: Tuis (0) no Localidades; cabecera sugerida: Tuis
+CA-05|Tayutic: Tayutic (11) solo poblados (no Barrios)
+CA-05|Santa Rosa: Santa Rosa de Turrialba (6) solo poblados (no Barrios)
+CA-05|Tres Equis: Tres Equis (Turrialba) (0) page not found
+CA-05|La Isabel: La Isabel (Turrialba) (0) page not found
+CA-05|Chirripó: Chirripó (distrito) (19) solo poblados (no Barrios)
+Traceback (most recent call last):
+  File "/Volumes/EXTERNO/repos/ayudas-rstc/tmp_resolve_from_canton.py", line 142, in <module>
+    main()
+    ~~~~^^
+  File "/Volumes/EXTERNO/repos/ayudas-rstc/tmp_resolve_from_canton.py", line 79, in main
+    links = canton_links(parent)
+  File "/Volumes/EXTERNO/repos/ayudas-rstc/tmp_resolve_from_canton.py", line 33, in canton_links
+    raise KeyError(f"No parse for {wiki}")
+KeyError: 'No parse for Cantón_de_Alvarado_(Cartago)'

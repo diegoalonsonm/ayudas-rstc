@@ -1,0 +1,566 @@
+[
+  {
+    "distrito_key": "CA-02|Paraíso",
+    "localidades": [],
+    "source": "https://es.wikipedia.org/wiki/Para%C3%ADso_%28Costa_Rica%29",
+    "note": "no Localidades; cabecera sugerida: Paraíso",
+    "wiki_title": "Paraíso (Costa Rica)"
+  },
+  {
+    "distrito_key": "CA-02|Santiago",
+    "localidades": [
+      "Acevedo",
+      "Ajenjal",
+      "Arrabará",
+      "Birrís (este)",
+      "Cúscares",
+      "Flor",
+      "Jetatuerta",
+      "Lapuente",
+      "Mesas",
+      "Mesitas",
+      "Nueva Ujarrás",
+      "Pedregal",
+      "Piedra Azul",
+      "Puente Fajardo",
+      "Río Regado",
+      "Sandalia",
+      "Talolinga",
+      "Veintiuno de Noviembre",
+      "El Yas"
+    ],
+    "source": "https://es.wikipedia.org/wiki/Santiago_de_Para%C3%ADso",
+    "note": "solo poblados (no Barrios)",
+    "wiki_title": "Santiago de Paraíso"
+  },
+  {
+    "distrito_key": "CA-02|Orosi",
+    "localidades": [
+      "Alegría",
+      "Alto Araya",
+      "Calle Jucó",
+      "Hotel",
+      "Nubes",
+      "Palomas",
+      "Palomo",
+      "Patillos",
+      "Puente Negro",
+      "Purisil",
+      "Queverí",
+      "Río Macho",
+      "San Rafael",
+      "Sitio",
+      "Tapantí",
+      "Troya",
+      "Villa Mills"
+    ],
+    "source": "https://es.wikipedia.org/wiki/Orosi",
+    "note": "solo poblados (no Barrios)",
+    "wiki_title": "Orosi"
+  },
+  {
+    "distrito_key": "CA-02|Cachí",
+    "localidades": [],
+    "source": "https://es.wikipedia.org/wiki/Cach%C3%AD",
+    "note": "Localidades vacía; cabecera sugerida: Cachí",
+    "wiki_title": "Cachí"
+  },
+  {
+    "distrito_key": "CA-02|Llanos de Santa Lucía",
+    "localidades": [
+      "Ayala",
+      "Páez",
+      "Salvador"
+    ],
+    "source": "https://es.wikipedia.org/wiki/Llanos_de_Santa_Luc%C3%ADa",
+    "note": "solo poblados (no Barrios)",
+    "wiki_title": "Llanos de Santa Lucía"
+  },
+  {
+    "distrito_key": "CA-02|Birrisito",
+    "localidades": [
+      "La Huerta",
+      "El Alto Jesús de la Misericordia (Alto Birrisito)",
+      "barrio El Carmen",
+      "el Chiral"
+    ],
+    "source": "https://es.wikipedia.org/wiki/Birrisito",
+    "note": "solo poblados (no Barrios)",
+    "wiki_title": "Birrisito"
+  },
+  {
+    "distrito_key": "CA-03|Tres Ríos",
+    "localidades": [
+      "La Antigua",
+      "Villas",
+      "La Cruz",
+      "La Carpintera"
+    ],
+    "source": "https://es.wikipedia.org/wiki/Tres_R%C3%ADos_%28La_Uni%C3%B3n%29",
+    "wiki_title": "Tres Ríos (La Unión)"
+  },
+  {
+    "distrito_key": "CA-03|San Diego",
+    "localidades": [
+      "Villas de Florencia",
+      "Eulalia",
+      "Jirales",
+      "Florencio del Castillo",
+      "Omega",
+      "Tacora",
+      "Paso Real"
+    ],
+    "source": "https://es.wikipedia.org/wiki/San_Diego_%28La_Uni%C3%B3n%29",
+    "wiki_title": "San Diego (La Unión)"
+  },
+  {
+    "distrito_key": "CA-03|San Juan",
+    "localidades": [
+      "Araucarias",
+      "Colinas de Montealegre",
+      "Danza del Sol",
+      "Herrán",
+      "Loma Verde",
+      "Unión",
+      "Villas de Ayarco",
+      "Montufar",
+      "Monserrat",
+      "Terralta",
+      "Terracafe",
+      "Hacienda Sacramento y Hacienda Imperial"
+    ],
+    "source": "https://es.wikipedia.org/wiki/San_Juan_de_La_Uni%C3%B3n_%28Costa_Rica%29",
+    "wiki_title": "San Juan de La Unión (Costa Rica)"
+  },
+  {
+    "distrito_key": "CA-03|San Rafael",
+    "localidades": [
+      "Carpintera",
+      "San Miguel",
+      "San Vicente",
+      "Pilarica"
+    ],
+    "source": "https://es.wikipedia.org/wiki/San_Rafael_%28La_Uni%C3%B3n%29",
+    "wiki_title": "San Rafael (La Unión)"
+  },
+  {
+    "distrito_key": "CA-03|Concepción",
+    "localidades": [
+      "Cima",
+      "Cuadrante",
+      "Lirios",
+      "Llanos de Concepción",
+      "Naranjal",
+      "Poró",
+      "Salitrillo",
+      "San Francisco",
+      "San Josecito",
+      "Barrio Los Ángeles"
+    ],
+    "source": "https://es.wikipedia.org/wiki/Concepci%C3%B3n_de_La_Uni%C3%B3n",
+    "wiki_title": "Concepción de La Unión"
+  },
+  {
+    "distrito_key": "CA-03|Dulce Nombre",
+    "localidades": [
+      "Alto del Carmen",
+      "Tirrá"
+    ],
+    "source": "https://es.wikipedia.org/wiki/Dulce_Nombre_de_La_Uni%C3%B3n",
+    "wiki_title": "Dulce Nombre de La Unión"
+  },
+  {
+    "distrito_key": "CA-03|San Ramón",
+    "localidades": [
+      "Bellomonte",
+      "El Cerrito",
+      "Cumbres",
+      "Holandés",
+      "Mansiones",
+      "Montaña Rusa",
+      "Naranjal",
+      "San Josecito"
+    ],
+    "source": "https://es.wikipedia.org/wiki/San_Ram%C3%B3n_de_La_Uni%C3%B3n",
+    "note": "barrios",
+    "wiki_title": "San Ramón de La Unión"
+  },
+  {
+    "distrito_key": "CA-03|Río Azul",
+    "localidades": [
+      "Lindavista (Loma Gobierno)",
+      "Condominio Ayarco Boulevard"
+    ],
+    "source": "https://es.wikipedia.org/wiki/R%C3%ADo_Azul_%28Costa_Rica%29",
+    "wiki_title": "Río Azul (Costa Rica)"
+  },
+  {
+    "distrito_key": "CA-04|Juan Viñas",
+    "localidades": [
+      "Alpes",
+      "Buenos Aires",
+      "Maravilla",
+      "Naranjito",
+      "Naranjo",
+      "San Martín",
+      "Los Recuerdos",
+      "Caña Real",
+      "Flor de Liz"
+    ],
+    "source": "https://es.wikipedia.org/wiki/Juan_Vi%C3%B1as_%28Costa_Rica%29",
+    "wiki_title": "Juan Viñas (Costa Rica)"
+  },
+  {
+    "distrito_key": "CA-04|Tucurrique",
+    "localidades": [
+      "Alto Campos",
+      "Bajo Congo",
+      "Congo",
+      "Duan",
+      "Esperanza",
+      "Hamaca",
+      "Sabanilla",
+      "San Antonio del Monte",
+      "Volconda",
+      "Vueltas"
+    ],
+    "source": "https://es.wikipedia.org/wiki/Tucurrique",
+    "note": "solo poblados (no Barrios)",
+    "wiki_title": "Tucurrique"
+  },
+  {
+    "distrito_key": "CA-04|Pejibaye",
+    "localidades": [],
+    "source": "https://es.wikipedia.org/wiki/Pejibaye_de_Jim%C3%A9nez",
+    "note": "no Localidades; cabecera sugerida: Pejibaye",
+    "wiki_title": "Pejibaye de Jiménez"
+  },
+  {
+    "distrito_key": "CA-04|La Victoria",
+    "localidades": [
+      "Santa Elena",
+      "San Cristóbal",
+      "Los Mora",
+      "La Laguna",
+      "Chiz",
+      "Pith",
+      "Los Jovitos",
+      "La Victoria"
+    ],
+    "source": "https://es.wikipedia.org/wiki/La_Victoria_%28Costa_Rica%29",
+    "note": "caseríos",
+    "wiki_title": "La Victoria (Costa Rica)"
+  },
+  {
+    "distrito_key": "CA-05|Turrialba",
+    "localidades": [],
+    "source": "https://es.wikipedia.org/wiki/Turrialba_%28Costa_Rica%29",
+    "note": "no Localidades; cabecera sugerida: Turrialba",
+    "wiki_title": "Turrialba (Costa Rica)"
+  },
+  {
+    "distrito_key": "CA-05|La Suiza",
+    "localidades": [
+      "Leona"
+    ],
+    "source": "https://es.wikipedia.org/wiki/La_Suiza_de_Turrialba",
+    "wiki_title": "La Suiza de Turrialba"
+  },
+  {
+    "distrito_key": "CA-05|Peralta",
+    "localidades": [
+      "El Seis"
+    ],
+    "source": "https://es.wikipedia.org/wiki/Peralta_de_Turrialba",
+    "note": "solo poblados (no Barrios)",
+    "wiki_title": "Peralta de Turrialba"
+  },
+  {
+    "distrito_key": "CA-05|Santa Cruz",
+    "localidades": [
+      "Bajos de Bonilla",
+      "Bolsón",
+      "Bonilla",
+      "Buenos Aires",
+      "Calle Vargas",
+      "Carmen",
+      "Esperanza",
+      "Guayabo Arriba",
+      "La Central",
+      "La Fuente",
+      "Pastora",
+      "Picada",
+      "Raicero",
+      "Reunión",
+      "San Antonio",
+      "San Diego",
+      "San Rafael",
+      "Torito"
+    ],
+    "source": "https://es.wikipedia.org/wiki/Santa_Cruz_%28Turrialba%29",
+    "note": "solo poblados (no Barrios)",
+    "wiki_title": "Santa Cruz (Turrialba)"
+  },
+  {
+    "distrito_key": "CA-05|Santa Teresita",
+    "localidades": [
+      "Cooperativa"
+    ],
+    "source": "https://es.wikipedia.org/wiki/Santa_Teresita_%28Turrialba%29",
+    "wiki_title": "Santa Teresita (Turrialba)"
+  },
+  {
+    "distrito_key": "CA-05|Pavones",
+    "localidades": [
+      "Angostura",
+      "Bóveda",
+      "Buenavista",
+      "Chitaría",
+      "Eslabón",
+      "Isla Bonita",
+      "Jabillos",
+      "San Rafael",
+      "Sitio Mata",
+      "Yama"
+    ],
+    "source": "https://es.wikipedia.org/wiki/Pavones_de_Turrialba",
+    "note": "solo poblados (no Barrios)",
+    "wiki_title": "Pavones de Turrialba"
+  },
+  {
+    "distrito_key": "CA-05|Tuis",
+    "localidades": [],
+    "source": "https://es.wikipedia.org/wiki/Tuis",
+    "note": "no Localidades; cabecera sugerida: Tuis",
+    "wiki_title": "Tuis"
+  },
+  {
+    "distrito_key": "CA-05|Tayutic",
+    "localidades": [
+      "Bajo Pacuare (sur)",
+      "Dos Amigos",
+      "Dulce Nombre",
+      "Guineal",
+      "Jicotea",
+      "Mina",
+      "Morado",
+      "Quebradas",
+      "San Martín",
+      "San Rafael",
+      "Tacotal"
+    ],
+    "source": "https://es.wikipedia.org/wiki/Tayutic",
+    "note": "solo poblados (no Barrios)",
+    "wiki_title": "Tayutic"
+  },
+  {
+    "distrito_key": "CA-05|Santa Rosa",
+    "localidades": [
+      "Aquiares",
+      "Bolsón",
+      "Carmen",
+      "Río Claro",
+      "Verbena Norte",
+      "Verbena Sur"
+    ],
+    "source": "https://es.wikipedia.org/wiki/Santa_Rosa_de_Turrialba",
+    "note": "solo poblados (no Barrios)",
+    "wiki_title": "Santa Rosa de Turrialba"
+  },
+  {
+    "distrito_key": "CA-05|Tres Equis",
+    "localidades": [],
+    "source": "https://es.wikipedia.org/wiki/Tres_Equis_de_Turrialba",
+    "note": "no Localidades; cabecera sugerida: Tres Equis",
+    "wiki_title": "Tres Equis de Turrialba"
+  },
+  {
+    "distrito_key": "CA-05|La Isabel",
+    "localidades": [
+      "Azul",
+      "Ánimas",
+      "Alto de Varas (Alto Varal)",
+      "Guayabo",
+      "Jesús María",
+      "La Isabel",
+      "San Martín"
+    ],
+    "source": "https://es.wikipedia.org/wiki/La_Isabel_de_Turrialba",
+    "note": "solo poblados (no Barrios)",
+    "wiki_title": "La Isabel de Turrialba"
+  },
+  {
+    "distrito_key": "CA-05|Chirripó",
+    "localidades": [
+      "Carolina",
+      "Chirripó Abajo",
+      "Chirripó Arriba",
+      "Damaris",
+      "Fortuna",
+      "Jekui",
+      "Moravia",
+      "Namaldí",
+      "Pacuare arriba",
+      "Paso Marcos",
+      "Tsipiri (Platanillo)",
+      "Playa Hermosa",
+      "Porvenir",
+      "Raíz de Hule",
+      "Río Blanco",
+      "Santubal",
+      "Surí",
+      "Vereh",
+      "Quetzal"
+    ],
+    "source": "https://es.wikipedia.org/wiki/Chirrip%C3%B3_%28distrito%29",
+    "note": "solo poblados (no Barrios)",
+    "wiki_title": "Chirripó (distrito)"
+  },
+  {
+    "distrito_key": "CA-06|Pacayas",
+    "localidades": [
+      "Lourdes",
+      "Patalillo"
+    ],
+    "source": "https://es.wikipedia.org/wiki/Pacayas",
+    "wiki_title": "Pacayas"
+  },
+  {
+    "distrito_key": "CA-06|Cervantes",
+    "localidades": [
+      "Bajo Malanga"
+    ],
+    "source": "https://es.wikipedia.org/wiki/Cervantes_%28Costa_Rica%29",
+    "wiki_title": "Cervantes (Costa Rica)"
+  },
+  {
+    "distrito_key": "CA-06|Capellades",
+    "localidades": [
+      "Bajos de Abarca",
+      "Buena Vista",
+      "Cantarranas",
+      "Capellades",
+      "Coliblanco",
+      "El Centro",
+      "El Tronco",
+      "La Enseñanza",
+      "La Plaza",
+      "Lourdes",
+      "Santa Teresa"
+    ],
+    "source": "https://es.wikipedia.org/wiki/Capellades_%28Costa_Rica%29",
+    "note": "solo poblados (no Barrios)",
+    "wiki_title": "Capellades (Costa Rica)"
+  },
+  {
+    "distrito_key": "CA-07|San Rafael",
+    "localidades": [
+      "Alto Cerrillos (Corazón de Jesús)",
+      "Artavia",
+      "Barrial",
+      "Bosque",
+      "Breñas",
+      "Caballo Blanco",
+      "Chircagre",
+      "Flores",
+      "Gamboa",
+      "José Jesús Méndez",
+      "Juan Pablo II",
+      "Sagrada Familia",
+      "Monseñor Sanabria"
+    ],
+    "source": "https://es.wikipedia.org/wiki/San_Rafael_%28Oreamuno%29",
+    "wiki_title": "San Rafael (Oreamuno)"
+  },
+  {
+    "distrito_key": "CA-07|Cot",
+    "localidades": [
+      "Mata de Mora",
+      "Páez",
+      "Paso Ancho",
+      "San Cayetano"
+    ],
+    "source": "https://es.wikipedia.org/wiki/Cot_%28Oreamuno%29",
+    "note": "solo poblados (no Barrios)",
+    "wiki_title": "Cot (Oreamuno)"
+  },
+  {
+    "distrito_key": "CA-07|Potrero Cerrado",
+    "localidades": [
+      "Maya"
+    ],
+    "source": "https://es.wikipedia.org/wiki/Potrero_Cerrado",
+    "wiki_title": "Potrero Cerrado"
+  },
+  {
+    "distrito_key": "CA-07|Cipreses",
+    "localidades": [
+      "Aguas",
+      "Barrionuevo",
+      "Boquerón",
+      "Capira",
+      "Oratorio"
+    ],
+    "source": "https://es.wikipedia.org/wiki/Cipreses_%28Costa_Rica%29",
+    "note": "solo poblados (no Barrios)",
+    "wiki_title": "Cipreses (Costa Rica)"
+  },
+  {
+    "distrito_key": "CA-07|Santa Rosa",
+    "localidades": [
+      "Cuesta Quemados",
+      "Pasquí",
+      "Platanillal",
+      "San Gerardo",
+      "San Juan",
+      "San Martín",
+      "San Pablo",
+      "Titoral"
+    ],
+    "source": "https://es.wikipedia.org/wiki/Santa_Rosa_de_Oreamuno",
+    "note": "solo poblados (no Barrios)",
+    "wiki_title": "Santa Rosa de Oreamuno"
+  },
+  {
+    "distrito_key": "CA-08|El Tejar",
+    "localidades": [],
+    "source": "https://es.wikipedia.org/wiki/El_Tejar_%28Costa_Rica%29",
+    "note": "Localidades vacía; cabecera sugerida: El Tejar",
+    "wiki_title": "El Tejar (Costa Rica)"
+  },
+  {
+    "distrito_key": "CA-08|San Isidro",
+    "localidades": [
+      "Guatuso",
+      "Higuito",
+      "Potrerillos"
+    ],
+    "source": "https://es.wikipedia.org/wiki/San_Isidro_de_El_Guarco",
+    "wiki_title": "San Isidro de El Guarco"
+  },
+  {
+    "distrito_key": "CA-08|Tobosi",
+    "localidades": [
+      "Achiotillo",
+      "Barrancas",
+      "Bodocal",
+      "Garita",
+      "Purires",
+      "Tablón"
+    ],
+    "source": "https://es.wikipedia.org/wiki/Tobosi",
+    "note": "solo poblados (no Barrios)",
+    "wiki_title": "Tobosi"
+  },
+  {
+    "distrito_key": "CA-08|Patio de Agua",
+    "localidades": [
+      "Bajo Zopilote",
+      "Caragral",
+      "Común"
+    ],
+    "source": "https://es.wikipedia.org/wiki/Patio_de_Agua",
+    "note": "solo poblados (no Barrios)",
+    "wiki_title": "Patio de Agua"
+  }
+]
